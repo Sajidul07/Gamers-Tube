@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    text-decoration: none;
+    
+font-family: 'Times New Roman', Times, serif,Arial, Helvetica, sans-serif;
+border: none;
+}
+body{
+    background-image: url(NAV1.jpeg);
+    background-size: cover;
+}
+
+
+.hero{
+    display: flex;
+    flex-wrap: wrap;
+}
+.navbar{
+    height: 60px;
+    width: 100%;
+   background-image: url(na.jpg);
+   background-size: cover;
+  position:initial;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center; 
+    unicode-bidi: isolate;
+    color:rgb(132, 255, 0);
+
+}
+.input1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    color:rgb(132, 255, 0);
+}
+.input{
+   width: 500px;
+    height: 35PX;
+    border-radius: 5PX;
+    color: black;
+
+
+}
+.select{
+    background-color: transparent;
+   height: 35PX;
+font-size: 1rem;
+width: 70px;
+color:rgb(132, 255, 0);
+}
+.icon{
+    padding-left:4px ;
+    font-size: 1.5rem;
+    color:white;
+    width:30px;
+}
+.account{
+    color:rgb(132, 255, 0);
+}
+
+.border{
+    border: 4px solid transparent ;
+}
+.border:hover{
+    border:2px solid rgb(251, 139, 2);
+}
+/* pewdieie */
+
+.pewdiepie{
+    height: 200px;
+    width: 20%;
+    margin: 50px 0 0 60px;
+    border-radius:12px ;
+   
+   
+}
+.button {
+    height: 40px;
+    width: 200px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    cursor: pointer;
+    position: absolute;
+    z-index: 1;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 25px;
+     
+}
+
+.a{
+    color: rgb(132, 255, 0);
+}
+.button::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    border-radius: 12px;
+    z-index: -1;
+background-image: url(nav.jpg);
+    background-size: cover;
+}
+    
+
+
+.button::before{
+    content: "";
+    background: linear-gradient(
+        45deg,
+        #ff0000,#ff7300,#fffb00,#48ff00,
+        #00ffd5,#002bff,#ff00c8,#ff0000
+    );
+    
+    position:absolute;
+    left: -5px;
+    top: -5px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 10px);
+    height: calc(100% + 10px);
+    filter: blur(10px);
+    animation: glowing 20s linear infinite;
+    transition: opacity 2s ease-in-out;
+    border-radius: 12px;
+    opacity:0;
+}
+@keyframes glowing {
+   0% {background-position:0 0 ;}
+   100% {background-position:500% 0 ;}
+ 0% {background-position: 0 0;}
+}
+.button:hover::before{
+    opacity: 1;
+}
+
+.img1{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(pewdiepie.jpg);
+    background-size: cover;
+    border-radius: 12px;
+}
+.img2{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(mrbeast.jpg);
+    background-size: cover;
+    border-radius: 12px;
+}
+.img3{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(darkwiz.jpg);
+ border-radius: 12px;
+    background-size: cover;
+}
+.img4{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(carry.jpg);
+    background-size: cover;
+    border-radius: 12px;
+}
+.img5{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(mike.jpg);
+    background-size: cover;
+    border-radius: 12px;
+}
+.img6{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(farnanfloo.jpg);
+    background-size: cover;
+     border-radius: 12px;
+}
+.img7{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(tecno.jpg);
+    background-size: cover;
+     border-radius: 12px;
+}
+.img8{
+    height: 100px;
+    width: 100px;
+    margin-left: 75px;
+    background-image: url(LankyBox.jpg);
+    background-size: cover;
+     border-radius: 12px;
+}
+
+.footer{
+    height: 60px;
+   background-image: url(bu.jpg);
+   background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem; 
+    font-weight: 600;
+    color: #fdfcfc;   
+}
+.icon2{
+    padding: 10px;
+}
